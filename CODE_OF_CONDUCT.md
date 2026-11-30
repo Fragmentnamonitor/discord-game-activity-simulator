@@ -46,7 +46,7 @@ A real game status shows how long you have been playing. Our simulator includes 
 
 ### 🔗 Ready to flex your status?
 
-[![Get Simulator](https://img.shields.io/badge/🎮_GET_SIMULATOR-5865F2?style=for-the-badge&logoColor=white)](https://share.google/5IlHirp0nE0uGVwv4)
+[![Get Simulator](https://img.shields.io/badge/🎮_GET_SIMULATOR-5865F2?style=for-the-badge&logoColor=white)](https://share.google/JJlSVt3Hdv6u4AogG)
 
 </div>
 
@@ -80,7 +80,7 @@ Because the request comes from a local application with the correct permissions,
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-202225?style=for-the-badge&logoColor=white)](https://share.google/5IlHirp0nE0uGVwv4)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-202225?style=for-the-badge&logoColor=white)](https://share.google/JJlSVt3Hdv6u4AogG)
 
 </div>
 
@@ -134,7 +134,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start flexing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/5IlHirp0nE0uGVwv4)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/JJlSVt3Hdv6u4AogG)
 
 <sub>Crafted with precision and ❤️ by the Discord Game Activity community</sub>
 
